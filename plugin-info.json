@@ -1,9 +1,9 @@
 {
-  "version": "2.9.8",
-  "download_url": "https://github.com/simonecampora/tkd-event-search/releases/download/v2.9.8/tkd-event-search.zip",
+  "version": "2.9.9",
+  "download_url": "https://github.com/simonecampora/tkd-event-search/releases/download/v2.9.9/tkd-event-search.zip",
   "requires": "5.8",
   "requires_php": "7.0",
   "homepage": "https://github.com/simonecampora/tkd-event-search",
-  "released": "2026-12-07T18:16:49.154Z",
-  "changelog": "Changes since wp-v2.9.7:\n\n- 4ccf7d0 Plugin 2.9.8 (athletes data: Cadet division for under-12s)\n- 557485a Athletes: add a Cadet division for under-12 categories"
+  "released": "2026-12-07T18:57:57.479Z",
+  "changelog": "Changes since wp-v2.9.8:\n\n- dcee502 Plugin 2.9.9 (private athlete database; no athlete data in the zip)\n- c9e2b75 Athletes: serve the database privately to signed-in WordPress users"
 }

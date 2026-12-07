@@ -1,9 +1,9 @@
 {
-  "version": "2.9.6",
-  "download_url": "https://github.com/simonecampora/tkd-event-search/releases/download/v2.9.6/tkd-event-search.zip",
+  "version": "2.9.7",
+  "download_url": "https://github.com/simonecampora/tkd-event-search/releases/download/v2.9.7/tkd-event-search.zip",
   "requires": "5.8",
   "requires_php": "7.0",
   "homepage": "https://github.com/simonecampora/tkd-event-search",
-  "released": "2026-12-07T16:35:23.449Z",
-  "changelog": "Changes since wp-v2.9.5:\n\n- 40c3b4e Plugin 2.9.6 (athletes data refresh: ITF England Nationals medal results)\n- 98968d9 Join near-certain duplicate athletes in the local list\n- ab6912d Keep the combined athlete list local; publish SportData only\n- 9d5e039 Add Kihapp as an athlete source; fix round-robin bout counting; Nationals (775) results\n- b79d815 Scraper: keep a merged-range category code (13125-6) as its own code\n- 0702831 Data: Open European Cup (773) timetable and refreshed entries; athletes rebuilt\n- b2aea6f Add event 773 (Open European Taekwon-Do ITF Cup 2026): config, entries, categories; athletes rebuilt"
+  "released": "2026-12-07T16:44:33.032Z",
+  "changelog": "Changes since wp-v2.9.6:\n\n- 92d5d9e Plugin 2.9.7 (athletes data: remove links to withdrawn Warrior Open 2025 videos)\n- d4b43cf Data: drop links to removed Warrior Open 2025 sparring videos"
 }

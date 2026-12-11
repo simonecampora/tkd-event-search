@@ -1,9 +1,9 @@
 {
-  "version": "3.0.0",
-  "download_url": "https://github.com/simonecampora/tkd-event-search/releases/download/v3.0.0/tkd-event-search.zip",
+  "version": "3.0.1",
+  "download_url": "https://github.com/simonecampora/tkd-event-search/releases/download/v3.0.1/tkd-event-search.zip",
   "requires": "5.8",
   "requires_php": "7.0",
   "homepage": "https://github.com/simonecampora/tkd-event-search",
-  "released": "2026-12-09T14:52:25.298Z",
-  "changelog": "Changes since wp-v2.9.9:\n\n- bc286b0 Plugin 3.0.0 (award ceremony and weigh-in schedules on the event page)\n- d557247 Euro Cup: add the award ceremony and weigh-in schedules to the timetable\n- 6d41e5c Filming sheets: generate the World Cup tracker tabs for any event, add Euro Cup VIPs"
+  "released": "2026-12-11T07:46:59.500Z",
+  "changelog": "Changes since wp-v3.0.0:\n\n- a9bd316 Plugin 3.0.1 (athlete database: optional page-password access)\n- 4d62065 Athletes: optionally unlock the database with one page's password\n- 0269613 Data: Open European Cup (773) draws published - 132 bracket categories, confirmed ring/pool/time for 1290 of 1366 bouts"
 }

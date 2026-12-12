@@ -1,9 +1,9 @@
 {
-  "version": "3.0.2",
-  "download_url": "https://github.com/simonecampora/tkd-event-search/releases/download/v3.0.2/tkd-event-search.zip",
+  "version": "3.0.3",
+  "download_url": "https://github.com/simonecampora/tkd-event-search/releases/download/v3.0.3/tkd-event-search.zip",
   "requires": "5.8",
   "requires_php": "7.0",
   "homepage": "https://github.com/simonecampora/tkd-event-search",
-  "released": "2026-12-11T19:58:02.418Z",
-  "changelog": "Changes since wp-v3.0.1:\n\n- 19dfcad Plugin 3.0.2: return to the settings page after Save Changes and athlete uploads\n- 5a144b8 Data: Open European Cup (773) day 1 medals; stop \"Select all\" doubling results"
+  "released": "2026-12-12T23:12:53.029Z",
+  "changelog": "Changes since wp-v3.0.2:\n\n- 98abc77 Plugin 3.0.3 (athletes: AETF-style Ranking tab)\n- 6e959cf Athletes: Ranking tab modelled on the AETF European Ranking System\n- 02ac82e HandleSport: PATAVIUM Cup 2026 and Italian Taekwon-Do Open 2026 results\n- f5ee444 Data: Open European Cup (773) day 2 medals"
 }
